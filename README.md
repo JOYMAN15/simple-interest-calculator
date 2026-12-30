@@ -40,3 +40,4 @@ Total Amount = Principal + Simple Interest
 
 ## Conclusion
 This project explains the basic concept of simple interest and demonstrates how interest can be calculated using a simple mathematical formula.
+Bug fix revert task
